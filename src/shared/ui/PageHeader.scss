@@ -1,0 +1,22 @@
+.page-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+
+  &__title {
+    margin: 0;
+    font-size: 1.6rem;
+  }
+
+  &__subtitle {
+    margin: 2px 0 0;
+    color: var(--color-muted);
+  }
+
+  &__actions {
+    display: flex;
+    gap: 8px;
+  }
+}

@@ -1,0 +1,12 @@
+.pagination {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  align-items: center;
+
+  &__position {
+    min-width: 130px;
+    text-align: center;
+    color: var(--color-muted);
+  }
+}

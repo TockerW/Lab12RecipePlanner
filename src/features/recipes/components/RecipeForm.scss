@@ -1,0 +1,36 @@
+.recipe-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 20px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+
+  &__row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+
+    &--four {
+      grid-template-columns: repeat(4, 1fr);
+
+      @media (max-width: 760px) {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+  }
+
+  &__error {
+    margin: 0;
+    padding: 8px 10px;
+    color: var(--color-danger);
+    border: 1px solid var(--color-danger);
+    border-radius: var(--radius);
+  }
+
+  &__actions {
+    display: flex;
+    gap: 8px;
+  }
+}

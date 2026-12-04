@@ -1,0 +1,69 @@
+// Лише справді глобальне: reset, теми (CSS-змінні), body.
+:root {
+  color-scheme: light;
+  --color-bg: #f4f7f5;
+  --color-surface: #ffffff;
+  --color-surface-2: #eaf0ec;
+  --color-ink: #1b2a22;
+  --color-muted: #5a6a61;
+  --color-line: #d5ded8;
+  --color-accent: #2b7a4b;
+  --color-accent-hover: #226239;
+  --color-on-accent: #ffffff;
+  --color-danger: #b3362f;
+  --color-warning: #a8670d;
+  --color-shadow: rgba(20, 40, 28, 0.12);
+  --radius: 8px;
+  --font-stack: 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --color-bg: #0f1613;
+  --color-surface: #17211c;
+  --color-surface-2: #213028;
+  --color-ink: #e6eee8;
+  --color-muted: #9db0a4;
+  --color-line: #2c3b33;
+  --color-accent: #4cc380;
+  --color-accent-hover: #6fd49a;
+  --color-on-accent: #07140d;
+  --color-danger: #ff8078;
+  --color-warning: #f0b45a;
+  --color-shadow: rgba(0, 0, 0, 0.5);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-stack);
+  line-height: 1.5;
+}
+
+img {
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+a {
+  color: var(--color-accent);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}

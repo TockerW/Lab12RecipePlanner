@@ -1,0 +1,11 @@
+.recipe-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 16px;
+  transition: opacity 0.15s;
+
+  // Показуємо попередні дані, поки завантажується нова сторінка.
+  &--dimmed {
+    opacity: 0.55;
+  }
+}

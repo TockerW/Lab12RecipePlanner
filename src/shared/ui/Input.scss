@@ -1,0 +1,15 @@
+.control {
+  width: 100%;
+  padding: 8px 10px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+
+  &--textarea {
+    resize: vertical;
+  }
+
+  &--invalid {
+    border-color: var(--color-danger);
+  }
+}

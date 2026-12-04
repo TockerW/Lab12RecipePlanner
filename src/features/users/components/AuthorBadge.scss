@@ -1,0 +1,23 @@
+.author-badge {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+
+  &--muted {
+    color: var(--color-muted);
+  }
+
+  &__avatar {
+    border-radius: 50%;
+    background: var(--color-surface-2);
+  }
+
+  &__retry {
+    padding: 0;
+    color: var(--color-accent);
+    text-decoration: underline;
+    background: none;
+    border: 0;
+    cursor: pointer;
+  }
+}

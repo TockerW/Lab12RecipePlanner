@@ -1,0 +1,30 @@
+.badge {
+  display: inline-block;
+  padding: 1px 10px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+  border-radius: 999px;
+
+  &--neutral {
+    background: var(--color-surface-2);
+    color: var(--color-ink);
+  }
+
+  &--accent {
+    background: var(--color-accent);
+    color: var(--color-on-accent);
+  }
+
+  &--warning {
+    background: transparent;
+    color: var(--color-warning);
+    border: 1px solid var(--color-warning);
+  }
+
+  &--danger {
+    background: transparent;
+    color: var(--color-danger);
+    border: 1px solid var(--color-danger);
+  }
+}

@@ -1,0 +1,21 @@
+.empty-state {
+  padding: 40px 16px;
+  text-align: center;
+  background: var(--color-surface);
+  border: 1px dashed var(--color-line);
+  border-radius: var(--radius);
+
+  &__title {
+    margin: 0;
+    font-weight: 600;
+  }
+
+  &__hint {
+    margin: 4px 0 0;
+    color: var(--color-muted);
+  }
+
+  &__action {
+    margin-top: 14px;
+  }
+}

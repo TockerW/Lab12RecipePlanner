@@ -1,0 +1,21 @@
+.add-to-plan {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+
+  &__recipe {
+    margin: 0;
+    font-weight: 600;
+  }
+
+  &__row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  &__actions {
+    display: flex;
+    gap: 8px;
+  }
+}

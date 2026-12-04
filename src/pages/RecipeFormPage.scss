@@ -1,0 +1,9 @@
+.recipe-form-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  > a {
+    align-self: flex-start;
+  }
+}
